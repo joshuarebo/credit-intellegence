@@ -22,3 +22,15 @@ hypothesis → change ONE thing (feature, model, param) → train on old loans
 - Reason codes available for every single decision.
 - Fairness check: approval and default rates by gender and age band reported.
 - Written up in `docs/MODEL_CARD.md`.
+
+## Run log
+
+### 2026-12-09 — contract refresh for Dec 2026–Mar 2027 (Claude)
+- **Did:** Read RULES.md, CLAUDE.md, STATE.md, AGENTS.md, README, `docs/`, `scripts/build_demo_data.py`, `ui/` and skimmed `../docs/`.
+  Added CURRENT STATE + start-of-session checklist to `CLAUDE.md`. Added position, what exists, blocked,
+  access-request checklist, decisions, Dec–Mar plan and first quick win to `STATE.md`. Created `docs/FUTURE_WORK_2027.md`.
+- **Gate result:** n/a (docs only; no code changed, nothing run). Facts checked against files (AUCs from `ui/demo_data.js`).
+- **Not done:** no access requests sent; no Safaricom data touched; `VISION.md` not created (needs Marvin's answers);
+  README status line not updated (outside this task's file list).
+- **Next:** send the access checklist (Doris, Iguazio/MLRun, MLflow) via the manager; book Marvin to agree product, label,
+  SMART goal and KES margin/loss; then reproduce Marvin's LR as the first quick win.

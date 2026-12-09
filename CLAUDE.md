@@ -1,5 +1,21 @@
 # CLAUDE.md — Rules for working in this repo
 
+## CURRENT STATE (9 Dec 2026) — READ FIRST
+- **Phase:** prototype done on public data (Home Credit); production work is **blocked on platform access**.
+- **Exists:** `scripts/build_demo_data.py` (7 models, 80/20 stratified holdout, best AUC ~0.758 XGBoost/EBM vs LR 0.726),
+  `ui/index.html` "Zuri Decision API" workbook page, `artifacts/*.joblib` (git-ignored), docs in `docs/`.
+- **Not built yet:** `src/`, `configs/`, `tests/`, `service/`, Dockerfile, MLflow runs, model card, deploy gate.
+- **Priority 1:** get access to **Doris** (data), **Iguazio/MLRun** (compute, serving), **MLflow** (tracking, registry).
+- **Priority 2:** with Marvin, fix the credit product, label and SMART goal; then baseline → challenger → registry → money impact.
+- **Stakeholder:** Marvin Gessa (business owner). Plan for Dec 2026–Mar 2027: `STATE.md` and `docs/FUTURE_WORK_2027.md`.
+- **Capacity:** part-time, alongside Zuri, USSD *100, Baze, Commissions, EBU and ad-hoc ETL. Keep each step small.
+
+## Start of every session (checklist)
+1. Read `C:\Users\HP\OneDrive\Desktop\knowledge-base\RULES.md` (detail on demand in `RULES_REFERENCE.md`). §5 ML rules apply.
+2. Read `STATE.md` and the latest entry in the `LOOP.md` run log.
+3. Re-read the relevant code before changing it. Do not trust docs or memory over the file.
+4. Confirm platform access (Doris query, Iguazio login, MLflow UI) before any data work. No access → work on docs/plans only.
+
 Read this file first, every session. Then read `STATE.md`, then `LOOP.md`.
 
 ## What this repo is
