@@ -1,5 +1,12 @@
 # CLAUDE.md — Rules for working in this repo
 
+## Harness (read first)
+- How I build: `C:/Users/HP/OneDrive/Desktop/knowledge-base/RULES.md` (the map). Open only the file the task needs: `thinking/`, `design/`, `build/`,
+  `quality/`, `plans/`. Skills: `think`, `design-system`, `build-ui`, `quality-gate`, `handover`.
+- **Start:** this file → `STATE.md` → last `LOOP.md` entry → `py C:/Users/HP/OneDrive/Desktop/knowledge-base/checks/harness_check.py .`
+- **End:** update `STATE.md`, append to `LOOP.md` (did / gate / not done / next). One feature per session, with its check.
+- Where this project's rules differ from the knowledge-base, this project wins.
+
 ## CURRENT STATE (9 Dec 2026) — READ FIRST
 - **Phase:** prototype done on public data (Home Credit); production work is **blocked on platform access**.
 - **Exists:** `scripts/build_demo_data.py` (7 models, 80/20 stratified holdout, best AUC ~0.758 XGBoost/EBM vs LR 0.726),

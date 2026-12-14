@@ -34,3 +34,8 @@ hypothesis → change ONE thing (feature, model, param) → train on old loans
   README status line not updated (outside this task's file list).
 - **Next:** send the access checklist (Doris, Iguazio/MLRun, MLflow) via the manager; book Marvin to agree product, label,
   SMART goal and KES margin/loss; then reproduce Marvin's LR as the first quick win.
+
+### 2026-12-14 — harness: CLAUDE.md as a map
+- **Did:** CLAUDE.md now points to the knowledge-base harness (RULES.md map, skills, checks/harness_check.py). Docs only, no code change.
+- **Gate:** every old CLAUDE.md line present in CLAUDE.md or docs/PROJECT_CONTEXT.md (checked).
+- **Next:** run the harness check at session start; fix any FAIL.
